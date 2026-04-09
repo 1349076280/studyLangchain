@@ -1,0 +1,10 @@
+langchain<0.3.0
+langchain-community<0.3.0
+fastapi<0.100.0
+uvicorn
+python-dotenv
+langserve
+pydantic<2.0.0
+httpx<0.28.0
+openai
+sse_starlette
